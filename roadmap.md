@@ -1,5 +1,5 @@
 - [ ] Build and wire the live Study Reality Lab: solution-trap challenges, material backlog triage, and chapter retention/resuscitation; test the core flows.
-- [ ] Confirm whether anonymous access to the three selected public content tables can be restricted without breaking signed-out pages.
+- [x] Confirm public browsing should remain enabled for Study Apps, Test Series tests, and Community spaces; keep the related scan findings active.
 - [ ] Recreate the CBT Nexus reference structure in the shared app shell and dashboard/test pages, with mobile layouts that preserve hierarchy.
 - [ ] Remove dead Acrolly practice cards and their iframe route; shorten and relabel the Nexus landing card.
 - [ ] Add private-by-default story likes, author-only liker names, and owner notifications.
