@@ -15,6 +15,13 @@
       "when": 1794379446105,
       "tag": "0001_add_mcp_rate_limit",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797444925761,
+      "tag": "0002_create_rankers_shorts",
+      "breakpoints": true
     }
   ]
 }

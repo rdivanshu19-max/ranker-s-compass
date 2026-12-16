@@ -416,6 +416,94 @@ export type Database = {
         }
         Relationships: []
       }
+      learning_video_notes: {
+        Row: {
+          created_at: string
+          id: string
+          note: string
+          updated_at: string
+          user_id: string
+          video_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          note?: string
+          updated_at?: string
+          user_id: string
+          video_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          note?: string
+          updated_at?: string
+          user_id?: string
+          video_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "learning_video_notes_video_id_fkey"
+            columns: ["video_id"]
+            isOneToOne: false
+            referencedRelation: "learning_videos"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      learning_videos: {
+        Row: {
+          category: string
+          chapter: string
+          created_at: string
+          created_by: string
+          description: string
+          drive_url: string | null
+          duration_seconds: number | null
+          id: string
+          published: boolean
+          subject: string
+          thumbnail_path: string | null
+          title: string
+          updated_at: string
+          video_path: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          category?: string
+          chapter?: string
+          created_at?: string
+          created_by: string
+          description?: string
+          drive_url?: string | null
+          duration_seconds?: number | null
+          id?: string
+          published?: boolean
+          subject?: string
+          thumbnail_path?: string | null
+          title: string
+          updated_at?: string
+          video_path?: string | null
+        }
+        Update: {
+          category?: string
+          chapter?: string
+          created_at?: string
+          created_by?: string
+          description?: string
+          drive_url?: string | null
+          duration_seconds?: number | null
+          id?: string
+          published?: boolean
+          subject?: string
+          thumbnail_path?: string | null
+          title?: string
+          updated_at?: string
+          video_path?: string | null
+        }
+        Relationships: []
+      }
       materials: {
         Row: {
           created_at: string
@@ -774,6 +862,36 @@ export type Database = {
           referrer_id?: string
         }
         Relationships: []
+      }
+      saved_learning_videos: {
+        Row: {
+          created_at: string
+          id: string
+          user_id: string
+          video_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          user_id: string
+          video_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          user_id?: string
+          video_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "saved_learning_videos_video_id_fkey"
+            columns: ["video_id"]
+            isOneToOne: false
+            referencedRelation: "learning_videos"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       space_members: {
         Row: {
