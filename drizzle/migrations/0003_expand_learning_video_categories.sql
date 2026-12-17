@@ -1,0 +1,2 @@
+ALTER TABLE public.learning_videos DROP CONSTRAINT learning_videos_category_check;
+ALTER TABLE public.learning_videos ADD CONSTRAINT learning_videos_category_check CHECK (category IN ('concept', 'basics', 'visual_lecture', 'lecture', 'revision', 'practice'));
